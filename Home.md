@@ -9,9 +9,6 @@
 * [EAP: Architecture Specification and Prototype](eap)
 * [PA: Product and Presentation](pa)
 
-## Artefacts Checklist
-
-*  [Flick Artifacts Checklist](Checklists)
 
 ## Team
 
